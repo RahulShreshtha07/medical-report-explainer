@@ -1,0 +1,8 @@
+pymupdf
+pandas
+numpy
+sentence-transformers
+faiss-cpu
+streamlit
+textstat
+scikit-learn
